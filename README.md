@@ -2,15 +2,10 @@
 
 <p align="center">First-year Computer Science student at Batangas State University. Aspiring ML engineer, learning in public.</p>
 
-<!-- <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,react,expo,cpp,html,git,supabase,vercel,figma&theme=dark" height="36" alt="Tech stack: TypeScript, React, Expo, C++, HTML, Git, Supabase, Vercel, Figma" />
-</p> -->
-
 <p align="center">
-  <img src="https://skillicons.dev" height="36" alt="Tech stack: TypeScript, React, C++, HTML, Git, Supabase, Vercel, Figma" />
-  <img src="https://shields.io" height="36" alt="Expo" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,cpp,html,git,supabase,vercel,figma" height="36" alt="Tech stack: Python, TypeScript, React, C++, HTML, Git, Supabase, Vercel, Figma" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo" />
 </p>
-
 
 <p align="center">
   <img src="https://img.shields.io/badge/studying-Computer%20Science-3178C6?style=flat" alt="Studying Computer Science" />
@@ -25,7 +20,4 @@
   <img height="180" src="https://github-readme-stats.shion.dev/api?username=kyleooi443&theme=github_dark&hide_border=true&show_icons=true&border_radius=6&include_all_commits=false&count_private=false" alt="GitHub stats" />
   <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kyleooi443&theme=github_dark&hide_border=true&border_radius=6&layout=compact&langs_count=6&card_width=300" alt="Top languages" />
 </p>
-<!-- <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kyleooi443&label=Profile%20views&color=238636&style=flat" alt="Profile views" />
-</p> -->
 </details>
