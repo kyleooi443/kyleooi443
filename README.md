@@ -2,9 +2,15 @@
 
 <p align="center">First-year Computer Science student at Batangas State University. Aspiring ML engineer, learning in public.</p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,react,expo,cpp,html,git,supabase,vercel,figma&theme=dark" height="36" alt="Tech stack: TypeScript, React, Expo, C++, HTML, Git, Supabase, Vercel, Figma" />
+</p> -->
+
+<p align="center">
+  <img src="https://skillicons.dev" height="36" alt="Tech stack: TypeScript, React, C++, HTML, Git, Supabase, Vercel, Figma" />
+  <img src="https://shields.io" height="36" alt="Expo" />
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/studying-Computer%20Science-3178C6?style=flat" alt="Studying Computer Science" />
