@@ -3,8 +3,7 @@
 <p align="center">First-year Computer Science student at Batangas State University. Aspiring ML engineer, learning in public.</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,react,cpp,html,git,supabase,vercel,figma" height="36" alt="Tech stack: Python, TypeScript, React, C++, HTML, Git, Supabase, Vercel, Figma" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,cpp,swift,html,git,supabase,vercel,figma" height="36" alt="Tech stack: Python, TypeScript, React, C++, Swift, HTML, Git, Supabase, Vercel, Figma" />
 </p>
 
 <p align="center">
