@@ -1,6 +1,6 @@
 <h1 align="center">Kyle Masilang</h1>
 
-<p align="center">First-year CS student at BatStateU building ML apps that solve local problems. AIdeathon Top 10.</p>
+<p align="center">First-year CS student at BatStateU </p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,react,cpp,swift,html,git,supabase,vercel,figma" height="36" alt="Tech stack: Python, TypeScript, React, C++, Swift, HTML, Git, Supabase, Vercel, Figma" />
