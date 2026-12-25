@@ -10,4 +10,4 @@ Learning     ████████████████████  every
 Stack        Rust, TypeScript, React, Python, Swift, C++
 ```
 
-Need a hackathon teammate or a collaborator? I'm in.
+Building and still figuring it out, for the love of the game.
