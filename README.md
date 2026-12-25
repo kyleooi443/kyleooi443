@@ -1,4 +1,4 @@
-## Hi, I'm Kyle!
+# Hi, I'm Kyle!
 
 I study computer science at BatStateU. I learn best by building things.
 
