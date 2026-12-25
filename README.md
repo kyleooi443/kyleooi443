@@ -10,4 +10,3 @@ Learning     ████████████████████  every
 Stack        Rust, TypeScript, React, Python, Swift, C++
 ```
 
-Building and still figuring it out, for the love of the game.
