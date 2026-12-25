@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/open%20to-hackathons%20%26%20collabs-8957E5?style=flat" alt="Open to hackathons and collaborations" />
 </p>
 
-<details open>
+<details>
 <summary>GitHub Stats</summary>
 <br/>
 <p align="center">
